@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Líder Digital Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login" class="login-wrap">
+    <div class="card">
+      <h1>Líder <span class="accent">Digital</span></h1>
+      <p>Chat em tempo real</p>
+      <input id="nick" placeholder="Digite seu apelido..." />
+      <button id="enter">Entrar no Chat</button>
+    </div>
+  </div>
+
+  <div id="chat" class="app" style="display:none">
+    <header class="topbar">
+      <div class="logo">Líder <span class="accent">Digital</span></div>
+      <div id="profileArea"></div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <div class="sidebar-header">Usuários Online <span id="count" class="badge">0</span></div>
+        <ul id="usersList" class="users-list"></ul>
+      </aside>
+
+      <main class="chat-area">
+        <div id="messages" class="messages">
+          <div class="empty">Nenhuma mensagem ainda. Seja o primeiro a conversar!</div>
+        </div>
+
+        <div class="composer">
+          <input id="messageInput" placeholder="Digite sua mensagem..." autocomplete="off"/>
+          <button id="sendBtn">Enviar</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
